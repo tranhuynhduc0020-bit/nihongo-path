@@ -1,0 +1,23 @@
+# Dependencies & build outputs
+node_modules/
+dist/
+*.local
+
+# Android / Capacitor generated & build outputs
+android/.gradle/
+android/.idea/
+android/build/
+android/app/build/
+android/app/src/main/assets/public/
+android/capacitor-cordova-android-plugins/
+android/local.properties
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# Secrets & OS files
+.env
+.env.*
+.DS_Store
+Thumbs.db

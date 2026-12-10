@@ -1,0 +1,25 @@
+{
+  "name": "Nihongo Path — Học & Luyện đề JLPT N5–N1",
+  "short_name": "Nihongo Path",
+  "description": "Học Flashcard FSRS, Hán-Việt và Luyện đề JLPT N5–N1 100% offline.",
+  "scope": "./",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f9fafb",
+  "theme_color": "#f9fafb",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
