@@ -2156,7 +2156,7 @@ export default function App() {
         {needsOnboarding && (
           <div className="card-box stack onboarding-card">
             <div>
-              <strong style={{ fontSize: '1.08rem' }}>Chào mừng đến với Nihongo Path! Chọn trình độ hiện tại của bạn:</strong>
+              <strong style={{ fontSize: '1.08rem' }}>Chào mừng đến với Hibi! Chọn trình độ hiện tại của bạn:</strong>
               <div className="muted" style={{ fontSize: '0.86rem' }}>
                 App sẽ tự nạp từ vựng nền đúng cấp và tự động báo khi bạn đủ lực lên cấp tiếp theo (N5 → N4 → N3 → N2 → N1).
               </div>

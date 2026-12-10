@@ -5,5 +5,5 @@ if not exist "dist\index.html" (
   call npm run build
 )
 start "" http://127.0.0.1:4173
-echo Nihongo Path dang chay tai http://127.0.0.1:4173 (dong cua so nay de tat).
+echo Hibi dang chay tai http://127.0.0.1:4173 (dong cua so nay de tat).
 call npm run preview

@@ -1072,7 +1072,7 @@ export async function exportStateToFile(state: AppState): Promise<string | null>
   const payload = buildSyncPayload(state);
   const json = JSON.stringify(payload, null, 2);
   const datePart = new Date().toISOString().slice(0, 10);
-  const fileName = `nihongo-path-sync-${datePart}.json`;
+  const fileName = `hibi-sync-${datePart}.json`;
 
   if (
     Capacitor.isNativePlatform() &&
@@ -1087,8 +1087,8 @@ export async function exportStateToFile(state: AppState): Promise<string | null>
     });
     try {
       await Share.share({
-        title: 'Đồng bộ Nihongo Path',
-        text: 'File đồng bộ lộ trình, điểm yếu và Flashcard tiếng Nhật (Nihongo Path)',
+        title: 'Đồng bộ Hibi',
+        text: 'File đồng bộ lộ trình, điểm yếu và Flashcard tiếng Nhật (Hibi)',
         url: written.uri,
         dialogTitle: 'Lưu hoặc gửi file đồng bộ sang PC',
       });
@@ -1107,7 +1107,7 @@ export async function exportStateToFile(state: AppState): Promise<string | null>
       const shareFile = new File([blob], fileName, { type: 'application/json' });
       if (!navigator.canShare || navigator.canShare({ files: [shareFile] })) {
         await navigator.share({
-          title: 'Sao lưu Nihongo Path',
+          title: 'Sao lưu Hibi',
           files: [shareFile],
         });
         return fileName;

@@ -34,8 +34,19 @@ export const TopBar = React.memo(function TopBar({
     <header className="topbar">
       <div className="topbar-inner">
         <div className="brand">
-          <span className="brand-mark">道</span>
-          <span>Nihongo Path</span>
+          <span className="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 512 512" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+              <path
+                fill="currentColor"
+                d="M 110 156 C 170 174, 342 174, 402 156 C 410 154, 418 160, 418 168 L 418 184 C 418 192, 412 198, 404 200 C 344 216, 168 216, 108 200 C 100 198, 94 192, 94 184 L 94 168 C 94 160, 102 154, 110 156 Z"
+              />
+              <rect x="156" y="190" width="44" height="202" rx="20" fill="currentColor" />
+              <rect x="312" y="190" width="44" height="202" rx="20" fill="currentColor" />
+              <rect x="166" y="256" width="180" height="38" rx="14" fill="currentColor" />
+              <circle cx="256" cy="118" r="20" fill="currentColor" />
+            </svg>
+          </span>
+          <span>Hibi</span>
         </div>
 
         <nav className="desktop-nav" aria-label="Điều hướng chính">

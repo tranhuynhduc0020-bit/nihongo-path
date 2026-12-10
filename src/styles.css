@@ -1,4 +1,4 @@
-/* Nihongo Path — Washi White & Japanese Indigo (Ai-iro) Study Notebook */
+/* Hibi — Washi White & Japanese Indigo / Obsidian Study Notebook */
 :root {
   --bg: #f9fafb;
   --surface: #ffffff;
@@ -157,13 +157,13 @@ input:focus, select:focus, textarea:focus {
   width: 28px;
   height: 28px;
   border-radius: 7px;
-  background: var(--accent);
-  color: #fff;
+  background: #0d1117;
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.14);
   display: grid;
   place-items: center;
-  font-family: var(--jp-font);
-  font-weight: 700;
-  font-size: 15px;
+  overflow: hidden;
+  flex-shrink: 0;
 }
 
 .desktop-nav {

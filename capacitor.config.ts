@@ -2,7 +2,7 @@ import type { CapacitorConfig } from '@capacitor/cli';
 
 const config: CapacitorConfig = {
   appId: 'app.nihongopath.srs',
-  appName: 'Nihongo Path',
+  appName: 'Hibi',
   webDir: 'dist',
   android: {
     allowMixedContent: false,
